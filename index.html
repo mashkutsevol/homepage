@@ -1,244 +1,219 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="stylesheet" href="styles.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Résumé</title>
+    <meta name="description" content="Mariia Kutsevol — QA Engineer résumé" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Mariia Kutsevol — Junior QA Engineer</title>
   </head>
   <body>
-    <main>
-  <div class="resume">
-    <div class="container">
-      <div class="resume__block">
-        <h1 class="contact-info__header">Mariia Kutsevol</h1>
-        <h3 class="contact-info__sub-header">QA Engineer</h3>
-        <div class="contact_info_container fh">
-          <div class="contact-info__block">
-            <a href="" rel="author" class="contact-info__item">
-                <div class="contact-info__item-icon-wrapper">
-                    <svg class="contact-info__item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
-                        <path
-                            d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0
-                            192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535
-                            13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817
-                            80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z">
-                        </path>
-                     </svg>
-                </div>
-                <span>Málaga, Spain</span>
-            </a>
-            <a href="https://www.linkedin.com/in/mariia-kutsevol/" rel="author" class="contact-info__item">
-                <div class="contact-info__item-icon-wrapper">
-                    <svg class="contact-info__item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                        <path
-                            d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9
-                            480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4
-                            416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9
-                            96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5
-                            38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9
-                            27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5
-                            62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z">
-                        </path>
-                    </svg>
-                </div>
-                <span>LinkedIn</span>
-            </a>
+    <input class="resume__star-toggle" type="checkbox" id="star-rain-toggle" />
+    <main class="resume">
+      <label class="resume__star-button" for="star-rain-toggle" aria-label="Toggle falling stars">✦</label>
+      <div class="resume__star-rain" aria-hidden="true">
+        <span>✦</span><span>✦</span><span>✦</span><span>✦</span>
+        <span>✦</span><span>✦</span><span>✦</span><span>✦</span>
+        <span>✦</span><span>✦</span><span>✦</span><span>✦</span>
+      </div>
+      <header class="contact-info">
+        <div class="contact-info__avatar-wrapper">
+          <span class="contact-info__decoration contact-info__decoration--one">✦</span>
+          <span class="contact-info__decoration contact-info__decoration--two">✦</span>
+          <span class="contact-info__decoration contact-info__decoration--three">✦</span>
+          <span class="contact-info__decoration contact-info__decoration--four">✦</span>
+          <span class="contact-info__decoration contact-info__decoration--five">✦</span>
+          <input class="contact-info__greeting-toggle" type="radio" name="greeting" id="greeting-start" checked />
+          <input class="contact-info__greeting-toggle" type="radio" name="greeting" id="greeting-hello" />
+          <input class="contact-info__greeting-toggle" type="radio" name="greeting" id="greeting-hello-ua" />
+          <input class="contact-info__greeting-toggle" type="radio" name="greeting" id="greeting-hola" />
+          <input class="contact-info__greeting-toggle" type="radio" name="greeting" id="greeting-world" />
+          <label class="contact-info__greeting-button contact-info__greeting-button--start" for="greeting-hello" aria-label="Show greeting"></label>
+          <label class="contact-info__greeting-button contact-info__greeting-button--hello" for="greeting-hello-ua" aria-label="Show next greeting"></label>
+          <label class="contact-info__greeting-button contact-info__greeting-button--hello-ua" for="greeting-hola" aria-label="Show next greeting"></label>
+          <label class="contact-info__greeting-button contact-info__greeting-button--hola" for="greeting-world" aria-label="Show next greeting"></label>
+          <label class="contact-info__greeting-button contact-info__greeting-button--world" for="greeting-hello" aria-label="Show next greeting"></label>
+          <div class="contact-info__greeting" aria-live="polite">
+            <span class="contact-info__greeting-text contact-info__greeting-text--hello">Hello!</span>
+            <span class="contact-info__greeting-text contact-info__greeting-text--hello-ua">Привіт!</span>
+            <span class="contact-info__greeting-text contact-info__greeting-text--hola">Hola!</span>
+            <span class="contact-info__greeting-text contact-info__greeting-text--world">Hello world!</span>
+          </div>
+          <div class="contact-info__avatar-control">
+            <img class="contact-info__avatar" src="assets/avatar.png" alt="Mariia Kutsevol" />
+          </div>
         </div>
 
-          <div class="contact-info__block contact-info__block--center">
-            <img class="contact-info__avatar" src="assets/avatar.jpg" alt="Avatar" />
+        <div class="contact-info__block">
+          <h1 class="contact-info__header">Mariia Kutsevol</h1>
+          <p class="contact-info__sub-header">Junior QA Engineer</p>
+          <p class="intro_text">
+            I'm Mariia, an Junior QA engineer interested in software testing and product quality.
+            After gaining initial testing experience at work and building Telegram bots as a pet project,
+            I realized that I enjoy finding issues, improving products, and creating reliable user experiences.
+          </p>
+          <div class="contact_info_container">
+            <a class="contact-info__item" href="https://www.google.com/maps/search/M%C3%A1laga,+Spain" target="_blank" rel="noreferrer">
+              <span class="contact-info__item-icon-wrapper" aria-hidden="true"><svg class="contact-info__item-icon" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></svg></span> Málaga, Spain
+            </a>
+            <a class="contact-info__item" href="https://www.linkedin.com/in/mariia-kutsevol/" target="_blank" rel="noreferrer">
+              <span class="contact-info__item-icon-wrapper" aria-hidden="true"><svg class="contact-info__item-icon" viewBox="0 0 24 24"><path d="M5.2 7.7H1.6V22h3.6V7.7ZM3.4 2A2.1 2.1 0 1 0 3.4 6.2 2.1 2.1 0 0 0 3.4 2ZM22 13.8c0-4.3-2.3-6.4-5.4-6.4a4.7 4.7 0 0 0-4.2 2.3v-2H8.8V22h3.6v-7.1c0-1.9.4-3.7 2.7-3.7 2.3 0 2.3 2.1 2.3 3.8v7H22v-8.2Z"/></svg></span> LinkedIn
+            </a>
+            <a class="contact-info__item" href="https://t.me/mshktsvl" target="_blank" rel="noreferrer">
+              <span class="contact-info__item-icon-wrapper" aria-hidden="true"><svg class="contact-info__item-icon" viewBox="0 0 24 24"><path d="m21.7 3.3-3.2 15.1c-.2 1.1-.9 1.4-1.8.9l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9-8.1c.4-.4-.1-.6-.6-.2L6 12.2 1.2 10.7c-1-.3-1-1 .2-1.5L20.1 2c.9-.3 1.8.2 1.6 1.3Z"/></svg></span> Telegram
+            </a>
+            <a class="contact-info__item" href="https://www.instagram.com/mashkutsevol" target="_blank" rel="noreferrer">
+              <span class="contact-info__item-icon-wrapper" aria-hidden="true"><svg class="contact-info__item-icon" viewBox="0 0 24 24"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6Zm9.1 1.5a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg></span> Instagram
+            </a>
           </div>
+        </div>
+      </header>
 
-          <div class="contact-info__block">
-            <a href="https://t.me/mshktsvl" rel="author" class="contact-info__item">
-                <div class="contact-info__item-icon-wrapper">
-                    <svg class="contact-info__item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-                      <!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com 
-                      License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
-                      <path d="M256 8a248 248 0 1 0 0 496 248 248 0 1 0 0-496zM371 176.7c-3.7 39.2-19.9 
-                      134.4-28.1 178.3-3.5 18.6-10.3 24.8-16.9 25.4-14.4 
-                      1.3-25.3-9.5-39.3-18.7-21.8-14.3-34.2-23.2-55.3-37.2-24.5-16.1-8.6-25 5.3-39.5 
-                      3.7-3.8 67.1-61.5 68.3-66.7 .2-.7 .3-3.1-1.2-4.4s-3.6-.8-5.1-.5c-2.2 .5-37.1 
-                      23.5-104.6 69.1-9.9 6.8-18.9 10.1-26.9 9.9-8.9-.2-25.9-5-38.6-9.1-15.5-5-27.9-7.7-26.8-16.3 
-                      .6-4.5 6.7-9 18.4-13.7 72.3-31.5 120.5-52.3 144.6-62.3 68.9-28.6 83.2-33.6 92.5-33.8 2.1 0 6.6 
-                      .5 9.6 2.9 2 1.7 3.2 4.1 3.5 6.7 .5 3.2 .6 6.5 .4 9.8z"/></svg>
+      <div class="main-info">
+        <aside class="additional-info">
+          <section class="resume__block additional-info__languages">
+            <h2 class="additional-info__languages-header resume__block-header resume__block-header--blue">Languages</h2>
+            <ul class="additional-info__languages-list">
+              <li class="additional-info__languages-item"><span>Ukrainian</span><strong>Native</strong></li>
+              <li class="additional-info__languages-item"><span>English</span><strong>B2</strong></li>
+              <li class="additional-info__languages-item"><span>Spanish</span><strong>A2</strong></li>
+            </ul>
+          </section>
+
+          <section class="resume__block additional-info__education">
+            <h2 class="additional-info__education-header resume__block-header resume__block-header--lavender">Education</h2>
+            <article class="additional-info__education-university">
+              <h3 class="additional-info__education-university-speciality">QA course</h3>
+              <p class="additional-info__education-university-name">Binary Studio Academy</p>
+            </article>
+          </section>
+
+          <section class="resume__block additional-info__about">
+            <h2 class="additional-info__about-header resume__block-header resume__block-header--pink">About me</h2>
+            <p>
+              <strong>I love learning</strong><br />
+              I am currently studying Spanish with an English-speaking teacher, so technically, I am improving
+              two languages at the same time. 📚
+            </p>
+            <p>
+              <strong>Planning, adaptability, and problem-solving are among my strongest skills</strong><br />
+              During my maternity leave, I somehow managed three relocations with a child (two of them
+              international) while handling all the paperwork, working on personal projects, and learning new
+              languages without kindergarten or a babysitter 💪
+            </p>
+            <p>
+              <strong>I have created two Telegram game bots: <a class="additional-info__project-link" href="https://t.me/spygame_ua_bot" target="_blank" rel="noreferrer">Spy</a> and <a class="additional-info__project-link" href="https://t.me/litera_croco_bot" target="_blank" rel="noreferrer">Litera</a></strong><br />
+              They were originally made just for fun for a small group of friends, but somehow other people keep
+              discovering and playing them too 🤖
+            </p>
+            <p>
+              <strong>I still dream of bringing my <a class="additional-info__project-link" href="https://drive.google.com/file/d/1eqypwgLtm5z-hcrwD0eWEu4znAuVikuy/view?usp=sharing" target="_blank" rel="noreferrer">MaMapa</a> app to life</strong><br />
+              It is designed to help mothers find child-friendly locations in Ukraine, but I currently do
+              not have enough funding to develop and launch it 💗
+            </p>
+            <p>
+              <strong>Outside of work, I enjoy baking and experimenting with new recipes</strong><br />
+              Baking and testing are surprisingly similar: you check the preconditions, follow the steps, compare
+              the actual result with the expected one, identify what went wrong, and improve the next version 🧁
+            </p>
+          </section>
+        </aside>
+
+        <div class="main-info__content">
+          <section class="resume__block skills">
+            <h2 class="skills__header resume__block-header resume__block-header--pink">Skills</h2>
+            <div class="skills__text">
+              <span>Manual QA</span><span>Bug Reporting</span><span>Quality Control</span>
+              <span>Requirements Analysis</span><span>Problem Solving</span>
+              <span>Attention to Detail</span><span>Analytical Thinking</span>
+              <span>Team Collaboration</span><span>Time Management</span><span>Adaptability</span>
+            </div>
+          </section>
+
+          <section class="resume__block experiences">
+            <h2 class="experiences__header resume__block-header resume__block-header--yellow">Experience</h2>
+            <div class="experiences__timeline">
+              <article class="experiences__company">
+                <div class="experiences__company-header">
+                  <span class="experiences__company-header-durability">2022–Present</span>
+                  <h3 class="experiences__company-header-name">Maternity Leave  &amp; Personal Projects</h3>
                 </div>
-                <span>Telegram</span>
-            </a>
-            <a href="https://www.instagram.com/mashkutsevol" rel="author" class="contact-info__item">
-                <div class="contact-info__item-icon-wrapper">
-                    <svg class="contact-info__item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                      <!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com 
-                      License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
-                      <path d="M194.4 211.7a53.3 53.3 0 1 0 59.2 88.6 53.3 53.3 0 1 0 
-                      -59.2-88.6zm142.3-68.4c-5.2-5.2-11.5-9.3-18.4-12-18.1-7.1-57.6-6.8-83.1-6.5-4.1 0-7.9 
-                      .1-11.2 .1s-7.2 0-11.4-.1c-25.5-.3-64.8-.7-82.9 6.5-6.9 2.7-13.1 6.8-18.4 12s-9.3 11.5-12 
-                      18.4c-7.1 18.1-6.7 57.7-6.5 83.2 0 4.1 .1 7.9 .1 11.1s0 7-.1 11.1c-.2 25.5-.6 65.1 6.5 83.2 
-                      2.7 6.9 6.8 13.1 12 18.4s11.5 9.3 18.4 12c18.1 7.1 57.6 6.8 83.1 6.5 4.1 0 7.9-.1 11.2-.1s7.2 
-                      0 11.4 .1c25.5 .3 64.8 .7 82.9-6.5 6.9-2.7 13.1-6.8 18.4-12s9.3-11.5 12-18.4c7.2-18 6.8-57.4 
-                      6.5-83 0-4.2-.1-8.1-.1-11.4s0-7.1 .1-11.4c.3-25.5 .7-64.9-6.5-83-2.7-6.9-6.8-13.1-12-18.4l0 
-                      .2zm-67.1 44.5c18.1 12.1 30.6 30.9 34.9 52.2s-.2 43.5-12.3 61.6c-6 9-13.7 16.6-22.6 22.6s-19 
-                      10.1-29.6 12.2c-21.3 4.2-43.5-.2-61.6-12.3s-30.6-30.9-34.9-52.2 .2-43.5 12.2-61.6 30.9-30.6 
-                      52.2-34.9 43.5 .2 61.6 12.2l.1 0zm29.2-1.3c-3.1-2.1-5.6-5.1-7.1-8.6s-1.8-7.3-1.1-11.1 2.6-7.1 5.2-9.8 
-                      6.1-4.5 9.8-5.2 7.6-.4 11.1 1.1 6.5 3.9 8.6 7 3.2 6.8 3.2 10.6c0 2.5-.5 5-1.4 7.3s-2.4 4.4-4.1 6.2-3.9 
-                      3.2-6.2 4.2-4.8 1.5-7.3 1.5c-3.8 0-7.5-1.1-10.6-3.2l-.1 0zM448 96c0-35.3-28.7-64-64-64L64 32C28.7 32 0 60.7 
-                      0 96L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-320zM357 389c-18.7 18.7-41.4 24.6-67 
-                      25.9-26.4 1.5-105.6 1.5-132 0-25.6-1.3-48.3-7.2-67-25.9s-24.6-41.4-25.8-67c-1.5-26.4-1.5-105.6 0-132 
-                      1.3-25.6 7.1-48.3 25.8-67s41.5-24.6 67-25.8c26.4-1.5 105.6-1.5 132 0 25.6 1.3 48.3 7.1 67 25.8s24.6 
-                      41.4 25.8 67c1.5 26.3 1.5 105.4 0 131.9-1.3 25.6-7.1 48.3-25.8 67l0 .1z"/>
-                    </svg>
+                <div class="experiences__company-project">
+                  <h3 class="experiences__company-project-name">Mobile Application Concept for Mothers</h3>
+                  <ul class="experiences__company-project-responsibilities">
+                  <li>Developed an app concept to help mothers find child-friendly locations and lactation rooms.</li>
+                  <li>Planned the app structure, design, functionality, and business plan.</li>
+                  <li>Participated in the Pochatok and Projector Experiment 1.01 grant programs.</li>
+                  </ul>
                 </div>
-                <span>Instagram</span>
-            </a>
-          </div>
+                <div class="experiences__company-project">
+                  <h3 class="experiences__company-project-name">Telegram Bots</h3>
+                  <ul class="experiences__company-project-responsibilities">
+                  <li>Created several Telegram bots using AI-assisted development tools.</li>
+                  <li>Developed the group games <a class="experiences__company-project-link" href="https://t.me/litera_croco_bot" target="_blank" rel="noreferrer">Litera</a> and <a class="experiences__company-project-link" href="https://t.me/spygame_ua_bot" target="_blank" rel="noreferrer">Spy</a>.</li>
+                  <li>Tested different scenarios, fixed functional issues, and improved usability.</li>
+                  <li>Deployed the bots, tested them in real groups, and collected user feedback.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="experiences__company">
+                <div class="experiences__company-header">
+                  <span class="experiences__company-header-durability">November 2021–August 2022</span>
+                  <h3 class="experiences__company-header-name">Ticket4Event</h3>
+                </div>
+                <div class="experiences__company-project">
+                  <span class="experiences__company-project-role">Account Manager</span>
+                  <h3 class="experiences__company-project-name">Biletum</h3>
+                  <ul class="experiences__company-project-responsibilities">
+                  <li>Supported existing clients and helped them with technical and product-related questions.</li>
+                  <li>Participated in testing a new version of the website during development.</li>
+                  <li>Identified functional issues, unexpected behaviour, and confusing elements of the user interface.</li>
+                  <li>Provided usability feedback and suggested improvements based on real client experience.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="experiences__company">
+                <div class="experiences__company-header">
+                  <span class="experiences__company-header-durability">January 2021–June 2021</span>
+                  <h3 class="experiences__company-header-name">U.N.C.L.E.</h3>
+                </div>
+                <div class="experiences__company-project">
+                  <span class="experiences__company-project-role">SMM Project Manager</span>
+                  <h3 class="experiences__company-project-name">Kotex, HiPP</h3>
+                  <ul class="experiences__company-project-responsibilities">
+                  <li>Developed social media content strategies for international brands.</li>
+                  <li>Managed project budgets and prepared regular performance reports.</li>
+                  <li>Organized the work of designers, copywriters, and other team members.</li>
+                  <li>Assigned tasks, coordinated processes, and monitored deadlines.</li>
+                  <li>Checked the quality of content and advertising materials before publication.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="experiences__company">
+                <div class="experiences__company-header">
+                  <span class="experiences__company-header-durability">October 2019–January 2021</span>
+                  <h3 class="experiences__company-header-name">Frukt Group</h3>
+                </div>
+                <div class="experiences__company-project">
+                  <span class="experiences__company-project-role">Lead Account Manager</span>
+                  <h3 class="experiences__company-project-name">EnglishDom, Frans.ua, Ortos, CaVa.Cool and more</h3>
+                  <ul class="experiences__company-project-responsibilities">
+                  <li>Started as an Account Manager and was promoted to Team Lead after five months due to fast learning and strong performance.</li>
+                  <li>Supported existing clients and helped resolve technical issues.</li>
+                  <li>Participated in recruiting, training, and onboarding new employees.</li>
+                  <li>Coordinated the work of a team of 10 technical specialists.</li>
+                  <li>Distributed tasks and monitored deadlines and the quality of completed projects.</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </section>
         </div>
       </div>
-    </div>
-    <div class="container">
-  <div class="resume__block">
-    <div class="intro">
-      <div class="intro__icon-wrapper">
-        <svg class="intro__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-          <path
-            d="M464 256h-80v-64c0-35.3 28.7-64 64-64h8c13.3 0 24-10.7
-            24-24V56c0-13.3-10.7-24-24-24h-8c-88.4 0-160 71.6-160 160v240c0
-            26.5 21.5 48 48 48h128c26.5 0 48-21.5
-            48-48V304c0-26.5-21.5-48-48-48zm-288 0H96v-64c0-35.3 28.7-64
-            64-64h8c13.3 0 24-10.7 24-24V56c0-13.3-10.7-24-24-24h-8C71.6 32 0
-            103.6 0 192v240c0 26.5 21.5 48 48 48h128c26.5 0
-            48-21.5 48-48V304c0-26.5-21.5-48-48-48z"
-          ></path>
-        </svg>
-      </div>
-      <p class="intro_text">I'm Mariia, an aspiring QA engineer interested in software testing and product quality. 
-        After gaining initial testing experience at work and building Telegram bots as a pet project, I realized that 
-        I enjoy finding issues, improving products, and creating reliable user experiences.
-      </p>
-    </div>
-  </div>
-</div>
-<div class="container">
-  <div class="resume__block">
-    <div class="skills">
-      <h3 class="skills__header">Skills</h3>
-      <p class="skills__text">Problem Solving, Attention to Detail, Analytical Thinking, Continuous Learning, 
-        Team Collaboration, Time Management, Adaptability, Requirements Analysis, Quality Control, Bug Reporting. </p>
-    </div>
-  </div>
-</div>
-<div class="container">
-  <div class="resume__block">
-    <div class="main-info fh">
-      <div class="experiences">
-        <h3 class="experiences__header">Experience</h3>
-          <div class="experiences__company">
-            <div class="experiences__company-header">
-              <span class="experiences__company-header-durability">2022 – Present</span>
-              <h3 class="experiences__company-header-name">Maternity Leave and Personal Projects</h3>
-            </div>
-            <div class="experiences__company-project">
-              <h3 class="experiences__company-project-name">QA Studies and Practical Training</h3>
-              <ul class="experiences__company-project-responsibilities">
-                <li>Started studying software testing and developing practical Manual QA skills.</li>
-              </ul>
-              <h3 class="experiences__company-project-name">Mobile Application Concept for Mothers</h3>
-              <ul class="experiences__company-project-responsibilities">
-                <li>Developed an app concept to help mothers find child-friendly locations and lactation rooms.</li>
-                <li>Planned the app structure, design, functionality, and business plan.</li>
-                <li>Participated in the Pochatok and Projector Experiment 1.01 grant programs.</li>
-              </ul>
-              <h3 class="experiences__company-project-name">Telegram Bots</h3>
-              <ul class="experiences__company-project-responsibilities">
-                <li>Created several Telegram bots using AI-assisted development tools.</li>
-                <li>Developed the group games Litera and Spy.</li>
-                <li>Tested different scenarios, fixed functional issues, and improved usability.</li>
-                <li>Deployed the bots, tested them in real groups, and collected user feedback.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="experiences__company">
-            <div class="experiences__company-header">
-              <span class="experiences__company-header-durability">November 2021 – August 2022</span>
-              <h3 class="experiences__company-header-name">Ticket4Event</h3>
-            </div>
-            <div class="experiences__company-project">
-              <span class="experiences__company-project-role">Account Manager</span>
-              <h3 class="experiences__company-project-name">Biletum</h3>
-              <ul class="experiences__company-project-responsibilities">
-                <li>Supported existing clients and helped them with technical and product-related questions.</li>
-                <li>Participated in testing a new version of the website during development.</li>
-                <li>Identified functional issues, unexpected behaviour, and confusing elements of the user interface.</li>
-                <li>Provided usability feedback and suggested improvements based on real client experience.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="experiences__company">
-            <div class="experiences__company-header">
-              <span class="experiences__company-header-durability">January 2021 – June 2021</span>
-              <h3 class="experiences__company-header-name">U.N.C.L.E.</h3>
-            </div>
-            <div class="experiences__company-project">
-              <span class="experiences__company-project-role">SMM Project Manager</span>
-              <h3 class="experiences__company-project-name">Kotex, Hipp</h3>
-              <ul class="experiences__company-project-responsibilities">
-                <li>Developed social media content strategies for international brands.</li>
-                <li>Managed project budgets and prepared regular performance reports</li>
-                <li>Organized the work of designers, copywriters, and other team members.</li>
-                <li>Assigned tasks, coordinated processes, and monitored deadlines.</li>
-                <li>Checked the quality of content and advertising materials before publication.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="experiences__company">
-            <div class="experiences__company-header">
-              <span class="experiences__company-header-durability">October 2019 – January 2021</span>
-              <h3 class="experiences__company-header-name">Frukt Group</h3>
-            </div>
-            <div class="experiences__company-project">
-              <span class="experiences__company-project-role">Lead Account Manager</span>
-              <h3 class="experiences__company-project-name">EnglishDom, Frans.ua, Ortos, CaVa.Cool...</h3>
-              <ul class="experiences__company-project-responsibilities">
-                <li>Started as an Account Manager and was promoted to Team Lead after five months due to fast learning and strong performance.</li>
-                <li>Supported existing clients and helped resolve technical issues.</li>
-                <li>Participated in recruiting, training, and onboarding new employees.</li>
-                <li>Coordinated the work of a team of 10 technical specialists.</li>
-                <li>Distributed tasks and monitored deadlines and the quality of completed projects</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-        <div class="additional-info fv">
-          <div class="additional-info__education">
-    <h3 class="additional-info__education-header">Education</h3>
-    <div class="additional-info__education-university">
-      <h3 class="additional-info__education-university-speciality">Informatics</h3>
-      <p class="additional-info__education-university-name">Oles Honchar Dnipro National University</p>
-    </div>
-  </div>
-  <div class="additional-info__languages">
-    <h3 class="additional-info__languages-header">Languages</h3>
-    <p class="additional-info__languages-item">English (B2)</p>
-    <p class="additional-info__languages-item">Ukrainian (native)</p>
-    <p class="additional-info__languages-item">Spanish (A2)</p>
-  </div>
-  <p class="intro_text">During my maternity leave, I somehow managed three relocations with a young child—two of them international—while handling all the paperwork, working on personal projects, and learning new languages without kindergarten or a babysitter. It was probably my most intensive course in planning, adaptability, and problem-solving.
-
-I am currently learning Spanish with an English-speaking teacher, so technically, I am learning two languages at the same time. Now that my child goes to school, I finally have enough time to focus on something that genuinely interests me—software testing.
-
-I also developed a concept for an app that helps mothers find child-friendly locations and lactation rooms. I still dream of bringing this idea to life, although I currently do not have enough funding to develop and launch it.
-
-Outside of work, I enjoy baking and experimenting with new recipes.
-
-I test applications and baking recipes with the same approach: follow the steps, check the result, find what went wrong, and try again. 🧁
-      </p>
-        </div>
-    </div>
-  </div>
-</div>
-
-  </div>
-  
-</main>
+    </main>
   </body>
 </html>
